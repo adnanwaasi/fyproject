@@ -1,9 +1,29 @@
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment / secrets
 .env
-.sisyphus/
+.env.*
 grokapi.txt
+
+# Generated pipeline output
+real/
+
+# Frontend
+node_modules/
 frontend/dist/
-frontend/node_modules/
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tooling
+.sisyphus/
